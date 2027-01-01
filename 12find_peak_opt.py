@@ -8,5 +8,5 @@ def find_peak(arr):
         else:
             high=mid
     return low
-arr=[1,3,5,8,4,2,6,5,7,6]
+arr=[1,3,5,8,9,10]
 print(find_peak(arr))
